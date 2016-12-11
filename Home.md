@@ -1,1 +1,1 @@
-  This file has code for a Python calculator. It was originally a Python experiment, but the objective slowly changed. The first few lines are part of my experimenting.  I based this code off some sample code from the [Raspberry Pi site](https://www.raspberrypi.org/). 
+  This file has code for a Python calculator. It was originally a Python experiment, but the objective slowly changed. The first few lines are part of my experimenting.  I based this code off some sample code from the [Raspberry Pi site](https://www.raspberrypi.org/learning/secret-agent-chat/). 
