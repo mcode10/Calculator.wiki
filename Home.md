@@ -1,1 +1,1 @@
-Welcome to the Calculator wiki! The page provided on the sidebar, Background Info, is the page to go to! However, please do NOT Dread the callaborator's wiki page.
+Welcome to the Calculator wiki! The page provided on the sidebar, Background Info, is the page to go to! However, please do NOT read the callaborator's wiki page.
