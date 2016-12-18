@@ -2,8 +2,16 @@ This file has code for a Python calculator. It was originally a Python experimen
 
 I have made a modification to how the loop exits. This modification is made so that the loop exits cleanly. The old code said this:
 
-    
+    while True:
+        while choice not in choices:
+
+
+    exit()
+            choice = '0'
+While the new code says this:
 If not for this modification, the Python IDE asks to kill the application, which is the result of the loop not exiting cleanly. Also, the loop might keep running while the app is closed, because the conditions for it to keep going might be met. This means it could unintentionally keep the processor running.
 
 I hope you like my calculator!
+
+P.S. I could not separate the lines of code between the while true statements and the code closing lines, though I meant to.
      
