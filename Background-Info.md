@@ -5,6 +5,7 @@ I have made a modification to how the loop exits. This modification is made so t
     while True:
         while choice not in choices:
 
+Later in the code:
 
     exit()
             choice = '0'
@@ -12,6 +13,7 @@ While the new code says this:
 
     while not readytoquit:
         while not readytoquit and choice not in choices:
+Later in the code:
 
     readytoquit = True
             choice = '0'
@@ -19,5 +21,5 @@ If not for this modification, the Python IDE asks to kill the application, which
 
 I hope you like my calculator!
 
-P.S. I could not separate the lines of code between the while true statements and the code closing lines, though I meant to.
+
      
