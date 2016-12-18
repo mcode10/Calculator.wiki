@@ -13,7 +13,8 @@ While the new code says this:
     while not readytoquit:
         while not readytoquit and choice not in choices:
 
-    
+    readytoquit = True
+            choice = '0'
 If not for this modification, the Python IDE asks to kill the application, which is the result of the loop not exiting cleanly. Also, the loop might keep running while the app is closed, because the conditions for it to keep going might be met. This means it could unintentionally keep the processor running.
 
 I hope you like my calculator!
