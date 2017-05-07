@@ -1,4 +1,4 @@
-This file has code for a Python 3 calculator. It was originally a Python experiment(I was new to Python at that point), but the objective slowly changed. The first few lines are part of my experimenting, so if you are using this for calculating purposes, please ignore them. They appear as little meaningless strings of numbers and forward slashes propping up before the menu.  I  have based some of this code off some sample code from the [Raspberry Pi site](https://www.raspberrypi.org/learning/secret-agent-chat/). 
+This repository is just one file that is a Python 3 Calculator. It was originally a Python experiment(I was new to Python at that point), but the objective slowly changed. The first few lines are part of my experimenting, so if you are using this for calculating purposes, please ignore them. They appear as little meaningless strings of numbers and forward slashes propping up before the menu.  I  have based some of this code off some sample code from the [Raspberry Pi site](https://www.raspberrypi.org/learning/secret-agent-chat/). 
 
 I have made a modification to how the loop exits. This modification is made so that the loop exits cleanly. The old code said this:
 
@@ -22,4 +22,4 @@ If not for this modification, the Python IDE asks to kill the application, which
 I hope you like my calculator!
 
 
-     
+  Note: This is a Python shell program.   
