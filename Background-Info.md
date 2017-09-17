@@ -22,4 +22,4 @@ If not for this modification, the Python IDE asks to kill the application, which
 I hope you like my calculator!
 
 
-  Note: This is a Python shell program.   
+  Note: This is a Python shell program, which requires IDLE 3.6.1 to run.   
