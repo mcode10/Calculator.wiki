@@ -1,1 +1,1 @@
-Copyright 2017 mcode10. You may use this code as long as this repository is referenced in the credits/dependencies.
+Copyright 2018 mcode10. You may use this code as long as this repository is referenced in the credits/dependencies.
